@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costa's Garden · Jardinagem em Lagoa, Algarve</title>
+<meta name="description" content="Costa's Garden — manutenção de jardins, podas, rega automática e tratamento de palmeiras (escaravelho-vermelho) em Lagoa e arredores, Algarve. Orçamento grátis por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&family=Fraunces:opsz,wght@9..144,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LandscapingBusiness","name":"Costa's Garden",
+"telephone":["+351962143383","+351919077929"],"email":"f.j.costagardens@gmail.com",
+"address":{"@type":"PostalAddress","addressLocality":"Lagoa","addressRegion":"Algarve","addressCountry":"PT"},
+"areaServed":"Lagoa, Algarve","sameAs":["https://www.instagram.com/f.j.costagardens/"]}
+</script>
+<style>
+:root{
+  --ink:#141414; --text:#3c3c3c; --muted:#8a8a8a; --line:#e8e8e8;
+  --ghost:#d9d9d9; --bg:#fff; --soft:#f6f6f3; --green:#2f7d1e; --black:#0b0b0b;
+  --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;font-weight:300;color:var(--text);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+.nav.solid{background:rgba(255,255,255,.97);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;max-width:none;padding:0 40px}
+@media(max-width:700px){.nav .wrap{padding:0 20px;height:70px}}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;transition:color .3s}
+.brand svg{width:40px;height:40px}
+.brand b{display:block;font-weight:500;font-size:1.05rem;letter-spacing:.04em;line-height:1.1}
+.brand small{display:block;font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;opacity:.8}
+.nav.solid .brand{color:var(--green)}
+.nav-links{display:flex;gap:34px;align-items:center;color:#fff;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:400}
+.nav.solid .nav-links{color:var(--ink)}
+.nav-links a{position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:currentColor;transition:width .3s}
+.nav-links a:hover::after{width:100%}
+.lang{display:flex;gap:10px;font-size:.72rem;letter-spacing:.14em}
+.lang button{background:none;border:0;color:inherit;cursor:pointer;font:inherit;opacity:.5;padding:2px}
+.lang button.on{opacity:1;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){.nav-links a{display:none}}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;
+  background:linear-gradient(180deg,rgba(10,25,8,.35) 0%,rgba(10,25,8,.15) 40%,rgba(10,25,8,.8) 100%),url("https://images.unsplash.com/photo-1780914071879-082812cf4971?w=2000&q=80&auto=format&fit=crop") center/cover}
+.hero .wrap{padding-bottom:12vh;width:100%}
+.hero .eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#cdeec0}
+.hero h1{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.1;font-size:clamp(2.6rem,7vw,5.4rem);max-width:13ch;margin:14px 0 20px}
+.hero p{font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:46ch;opacity:.92;margin-bottom:32px;font-weight:400}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero .hbtn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;transition:transform .15s,background .15s}
+.hero .hbtn:hover{transform:translateY(-2px)}
+.hero .hbtn svg{width:20px;height:20px}
+.hero .hbtn-wa{background:#25d366;color:#fff}
+.hero .hbtn-wa:hover{background:#1fb457}
+.hero .hbtn-ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.hero-loc{margin-top:36px;display:flex;gap:8px;align-items:center;font-size:.95rem;opacity:.85;font-weight:400}
+
+/* SECTION HEADS */
+section{padding:120px 0}
+.big{text-align:center;margin-bottom:56px;padding:0 20px}
+.big h2{font-weight:300;font-size:clamp(3rem,9vw,7rem);line-height:1;letter-spacing:.04em;text-transform:uppercase;color:var(--ghost)}
+.big a,.big span{display:inline-block;margin-top:18px;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.big a:hover{color:var(--ink)}
+
+/* PROJECT GRID */
+.projects{display:grid;grid-template-columns:1fr 1fr;max-width:var(--max);margin:0 auto}
+.projects figure{position:relative;overflow:hidden;aspect-ratio:3/2}
+.projects img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.projects figure:hover img{transform:scale(1.05)}
+.projects figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 26px;color:#fff;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent);opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}
+.projects figure:hover figcaption{opacity:1;transform:none}
+@media(max-width:700px){.projects{grid-template-columns:1fr}.projects figcaption{opacity:1;transform:none}}
+
+/* BEFORE / AFTER */
+.ba-sec{background:var(--soft)}
+.ba-grid{display:grid;grid-template-columns:1fr 440px;gap:80px;align-items:center}
+@media(max-width:900px){.ba-grid{grid-template-columns:1fr;gap:40px}}
+.kicker{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.ba-copy h3{font-weight:300;font-size:clamp(2rem,4vw,3rem);line-height:1.15;color:var(--ink);margin:14px 0 20px}
+.ba-copy p{max-width:44ch}
+.ba{position:relative;overflow:hidden;aspect-ratio:3/4;width:100%;max-width:440px;margin:0 auto;user-select:none;touch-action:pan-y;cursor:ew-resize}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--pos,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:1px;background:#fff}
+.ba .knob{position:absolute;top:50%;width:46px;height:46px;border-radius:50%;border:1px solid #fff;background:rgba(0,0,0,.25);backdrop-filter:blur(4px);transform:translate(-50%,-50%);display:grid;place-items:center;color:#fff}
+.ba .tag{position:absolute;top:16px;font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.ba .tag.l{left:18px}.ba .tag.r{right:18px}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:1000px){.services{grid-template-columns:1fr 1fr;gap:44px 22px}}
+@media(max-width:560px){.services{grid-template-columns:1fr}}
+.svc .ph{overflow:hidden;aspect-ratio:1/1}
+.svc img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.svc:hover img{transform:scale(1.05)}
+.svc h3{font-weight:600;font-size:1.02rem;letter-spacing:.1em;color:var(--ink);margin:24px 0 8px}
+.svc p{font-size:.9rem}
+.svc ul{list-style:none;margin-top:14px;font-size:.84rem;color:var(--muted)}
+.svc li{padding:7px 0;border-top:1px solid var(--line)}
+
+/* WHY */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;border-top:1px solid var(--line);padding-top:56px}
+@media(max-width:900px){.why{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.why{grid-template-columns:1fr}}
+.why b{display:block;font-weight:500;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
+.why p{font-size:.88rem}
+
+/* CONTACT BAND */
+.band{position:relative;color:#fff;text-align:center;padding:150px 24px;
+  background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url("img/lago-topiaria.jpg") center 55%/cover}
+.band h2{font-weight:300;font-size:clamp(1.8rem,4.4vw,3.4rem);letter-spacing:.06em;margin-bottom:14px}
+.band p{opacity:.85;margin-bottom:36px}
+.band .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;transition:background .3s,color .3s,border-color .3s}
+.btn svg{width:18px;height:18px}
+.btn-wa{background:#25d366;color:#fff;border:1px solid #25d366}
+.btn-wa:hover{background:#1fb457;border-color:#1fb457}
+.btn-line{border:1px solid rgba(255,255,255,.8);color:#fff}
+.btn-line:hover{background:#fff;color:var(--ink)}
+
+/* FOOTER */
+footer{background:var(--black);color:#9a9a9a;font-size:.84rem;padding:80px 0 34px}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+@media(max-width:860px){.fcols{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.fcols{grid-template-columns:1fr}}
+.fcols h4{font-weight:500;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:#5f5f5f;margin-bottom:18px}
+.fcols a,.fcols span{display:block;color:#e6e6e6;margin-bottom:8px;transition:color .2s;word-break:break-word}
+.fcols a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.fcols .fbrand .brand{display:flex;color:#fff;margin-bottom:18px}
+.fcols .fbrand .brand span{display:block;margin:0;color:#fff}
+.fbrand p{max-width:30ch}
+.fbottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #222;margin-top:60px;padding-top:26px;font-size:.76rem;color:#6a6a6a}
+
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 26px rgba(0,0,0,.25);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.96-3.48-.23-.36a9.43 9.43 0 1 1 7.99 4.42m8.02-17.45A11.27 11.27 0 0 0 12.05.75C5.8.75.72 5.82.72 12.07c0 2 .52 3.95 1.52 5.66L.62 23.25l5.65-1.48a11.3 11.3 0 0 0 5.78 1.47h.01c6.25 0 11.33-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M24 36c0-8 1-13 9-19-9 0-12 5-9 13-1-6-4-9-11-9 3 5 6 7 11 8z"/><path d="M14 37c6-2 14-2 20 0" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></symbol>
+</svg>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><svg><use href="#i-leaf"/></svg><span><b>Costa's Garden</b><small data-pt="Jardinagem" data-en="Gardening">Jardinagem</small></span></a>
+    <div class="nav-links">
+      <a href="#trabalhos" data-pt="Trabalhos" data-en="Our work">Trabalhos</a>
+      <a href="#servicos" data-pt="Serviços" data-en="Services">Serviços</a>
+      <a href="#contacto" data-pt="Contacto" data-en="Contact">Contacto</a>
+      <div class="lang"><button data-l="pt" class="on">PT</button><button data-l="en">EN</button></div>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow" data-pt="Jardinagem · Lagoa, Algarve" data-en="Gardening · Lagoa, Algarve">Jardinagem · Lagoa, Algarve</span>
+    <h1 data-pt="O seu jardim, sempre impecável." data-en="Your garden, always immaculate.">O seu jardim, sempre impecável.</h1>
+    <p data-pt="Manutenção de jardins, podas e topiária, rega automática e tratamento de palmeiras. Cuidamos do exterior da sua casa para que só tenha de o aproveitar." data-en="Garden maintenance, pruning and topiary, automatic irrigation and palm tree treatment. We look after the outside of your home so you can simply enjoy it.">Manutenção de jardins, podas e topiária, rega automática e tratamento de palmeiras. Cuidamos do exterior da sua casa para que só tenha de o aproveitar.</p>
+    <div class="hero-ctas">
+      <a class="hbtn hbtn-wa" href="https://wa.me/351962143383" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-pt="Pedir orçamento grátis" data-en="Get a free quote">Pedir orçamento grátis</span></a>
+      <a class="hbtn hbtn-ghost" href="#servicos" data-pt="Ver serviços" data-en="See services">Ver serviços</a>
+    </div>
+    <div class="hero-loc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-pt="Lagoa e arredores" data-en="Lagoa and surrounding areas">Lagoa e arredores</span></div>
+  </div>
+</header>
+
+<section id="trabalhos" style="padding-bottom:0">
+  <div class="big reveal">
+    <h2 data-pt="Trabalhos" data-en="Our work">Trabalhos</h2>
+    <a href="https://www.instagram.com/f.j.costagardens/" target="_blank" rel="noopener" data-pt="Ver mais no Instagram" data-en="See more on Instagram">Ver mais no Instagram</a>
+  </div>
+  <div class="projects reveal">
+    <figure><img loading="lazy" src="img/oliveiras.jpg" style="object-position:center 60%" alt="Olival com oliveiras podadas em nuvem"><figcaption data-pt="Oliveiras podadas em nuvem" data-en="Cloud-pruned olive trees">Oliveiras podadas em nuvem</figcaption></figure>
+    <figure><img loading="lazy" src="img/lago-topiaria.jpg" style="object-position:center 65%" alt="Topiária e buxos redondos junto a um lago"><figcaption data-pt="Topiária junto ao lago" data-en="Topiary by the pond">Topiária junto ao lago</figcaption></figure>
+    <figure><img loading="lazy" src="img/ciprestes-buda.jpg" style="object-position:center 70%" alt="Jardim formal com sebes de buxo e ciprestes"><figcaption data-pt="Sebes de buxo e ciprestes" data-en="Box hedges and cypresses">Sebes de buxo e ciprestes</figcaption></figure>
+    <figure><img loading="lazy" src="img/palmeiras-washingtonia.jpg" style="object-position:center 30%" alt="Palmeiras washingtonia limpas"><figcaption data-pt="Limpeza de palmeiras" data-en="Palm cleaning">Limpeza de palmeiras</figcaption></figure>  </div>
+</section>
+
+<section class="ba-sec" style="margin-top:120px">
+  <div class="wrap ba-grid">
+    <div class="ba-copy reveal">
+      <span class="kicker" data-pt="Antes e depois" data-en="Before &amp; after">Antes e depois</span>
+      <h3 data-pt="A diferença vê-se." data-en="You can see the difference.">A diferença vê-se.</h3>
+      <p data-pt="Poda e modelação de copa num trabalho nosso: a árvore volta a ter forma e o jardim fica arrumado. Arraste para comparar." data-en="Crown pruning and shaping on one of our jobs: the tree gets its shape back and the garden looks tidy. Drag to compare.">Poda e modelação de copa num trabalho nosso: a árvore volta a ter forma e o jardim fica arrumado. Arraste para comparar.</p>
+    </div>
+    <div class="ba reveal" id="ba">
+      <img src="img/poda-antes.jpg" alt="Árvore antes da poda">
+      <img class="after" src="img/poda-depois.jpg" alt="Árvore depois da poda">
+      <span class="tag l" data-pt="Antes" data-en="Before">Antes</span>
+      <span class="tag r" data-pt="Depois" data-en="After">Depois</span>
+      <div class="bar"></div>
+      <div class="knob" style="left:var(--pos,50%)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="big reveal">
+      <h2 data-pt="Serviços" data-en="Services">Serviços</h2>
+      <span data-pt="Pontual ou regular · moradias, vilas e condomínios" data-en="One-off or regular · homes, villas and condominiums">Pontual ou regular · moradias, vilas e condomínios</span>
+    </div>
+    <div class="services">
+      <article class="svc reveal">
+        <div class="ph"><img loading="lazy" src="img/ciprestes-buda.jpg" style="object-position:center 75%" alt="Jardim com sebes de buxo mantido pela Costa's Garden"></div>
+        <h3 data-pt="Manutenção de jardins" data-en="Garden maintenance">Manutenção de jardins</h3>
+        <p data-pt="O jardim tratado todas as semanas ou todos os meses, sem ter de pensar nisso." data-en="Your garden looked after weekly or monthly, without you having to think about it.">O jardim tratado todas as semanas ou todos os meses, sem ter de pensar nisso.</p>
+        <ul>
+          <li data-pt="Corte e tratamento de relva" data-en="Lawn mowing and care">Corte e tratamento de relva</li>
+          <li data-pt="Limpeza de canteiros e ervas daninhas" data-en="Flower bed and weed clearing">Limpeza de canteiros e ervas daninhas</li>
+          <li data-pt="Recolha de resíduos verdes" data-en="Green waste removal">Recolha de resíduos verdes</li>
+        </ul>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><img loading="lazy" src="img/lago-topiaria.jpg" style="object-position:center 70%" alt="Topiária e buxos podados pela Costa's Garden"></div>
+        <h3 data-pt="Podas e topiária" data-en="Pruning &amp; topiary">Podas e topiária</h3>
+        <p data-pt="Árvores, arbustos e sebes podados com segurança, para ficarem saudáveis e com forma." data-en="Trees, shrubs and hedges pruned safely, keeping them healthy and in shape.">Árvores, arbustos e sebes podados com segurança, para ficarem saudáveis e com forma.</p>
+        <ul>
+          <li data-pt="Poda de árvores e arbustos" data-en="Tree and shrub pruning">Poda de árvores e arbustos</li>
+          <li data-pt="Topiária e modelação" data-en="Topiary and shaping">Topiária e modelação</li>
+          <li data-pt="Corte e modelação de sebes" data-en="Hedge trimming and shaping">Corte e modelação de sebes</li>
+        </ul>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1770664945615-52203ab54c88?w=900&q=75&auto=format&fit=crop" alt="Aspersores a regar relva"></div>
+        <h3 data-pt="Rega automática" data-en="Automatic irrigation">Rega automática</h3>
+        <p data-pt="Rega bem feita poupa água, e no Algarve isso conta. Instalamos e reparamos." data-en="Good irrigation saves water, which matters in the Algarve. We install and repair.">Rega bem feita poupa água, e no Algarve isso conta. Instalamos e reparamos.</p>
+        <ul>
+          <li data-pt="Instalação de sistemas de rega" data-en="Irrigation system installation">Instalação de sistemas de rega</li>
+          <li data-pt="Reparação de fugas e aspersores" data-en="Leak and sprinkler repair">Reparação de fugas e aspersores</li>
+          <li data-pt="Programação e afinação" data-en="Programming and tuning">Programação e afinação</li>
+        </ul>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><img loading="lazy" src="img/palmeiras-washingtonia.jpg" style="object-position:center 25%" alt="Palmeiras tratadas pela Costa's Garden"></div>
+        <h3 data-pt="Tratamento de palmeiras" data-en="Palm tree treatment">Tratamento de palmeiras</h3>
+        <p data-pt="O escaravelho-vermelho (Rhynchophorus ferrugineus) é a maior ameaça às palmeiras do Algarve. Protegemos as suas antes que seja tarde." data-en="The red palm weevil (Rhynchophorus ferrugineus) is the biggest threat to palm trees in the Algarve. We protect yours before it's too late.">O escaravelho-vermelho (Rhynchophorus ferrugineus) é a maior ameaça às palmeiras do Algarve. Protegemos as suas antes que seja tarde.</p>
+        <ul>
+          <li data-pt="Tratamento preventivo e curativo" data-en="Preventive and curative treatment">Tratamento preventivo e curativo</li>
+          <li data-pt="Inspeção e deteção de sinais de praga" data-en="Inspection and pest detection">Inspeção e deteção de sinais de praga</li>
+          <li data-pt="Limpeza e poda de palmeiras" data-en="Palm cleaning and pruning">Limpeza e poda de palmeiras</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="why reveal" style="margin-top:100px">
+      <div><b data-pt="Orçamento grátis" data-en="Free quote">Orçamento grátis</b><p data-pt="Mande fotos do jardim por WhatsApp e respondemos com um preço." data-en="Send photos of your garden on WhatsApp and we'll reply with a price.">Mande fotos do jardim por WhatsApp e respondemos com um preço.</p></div>
+      <div><b data-pt="Empresa local" data-en="Local business">Empresa local</b><p data-pt="Estamos em Lagoa e conhecemos o clima e as plantas do Algarve." data-en="We're based in Lagoa and know the Algarve's climate and plants.">Estamos em Lagoa e conhecemos o clima e as plantas do Algarve.</p></div>
+      <div><b data-pt="Sempre no WhatsApp" data-en="Always on WhatsApp">Sempre no WhatsApp</b><p data-pt="Dois números disponíveis no WhatsApp: fale connosco quando lhe der jeito." data-en="Two numbers available on WhatsApp: reach us whenever suits you.">Dois números disponíveis no WhatsApp: fale connosco quando lhe der jeito.</p></div>
+      <div><b data-pt="Pontual ou regular" data-en="One-off or regular">Pontual ou regular</b><p data-pt="Uma limpeza grande ou um contrato de manutenção: escolha o que lhe convém." data-en="A big clean-up or a maintenance plan: you choose what suits you.">Uma limpeza grande ou um contrato de manutenção: escolha o que lhe convém.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contacto">
+  <h2 class="reveal" data-pt="Vamos tratar do seu jardim?" data-en="Shall we take care of your garden?">Vamos tratar do seu jardim?</h2>
+  <p class="reveal" data-pt="Mande duas ou três fotos por WhatsApp e diga a zona. Respondemos com o orçamento." data-en="Send two or three photos on WhatsApp and tell us your area. We'll reply with a quote.">Mande duas ou três fotos por WhatsApp e diga a zona. Respondemos com o orçamento.</p>
+  <div class="row reveal">
+    <a class="btn btn-wa" href="https://wa.me/351962143383" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-pt="Falar no WhatsApp" data-en="Chat on WhatsApp">Falar no WhatsApp</span></a>
+    <a class="btn btn-line" href="tel:+351962143383" data-pt="Ligar 962 143 383" data-en="Call 962 143 383">Ligar 962 143 383</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div class="fbrand">
+        <a href="#top" class="brand"><svg><use href="#i-leaf"/></svg><span><b>Costa's Garden</b><small data-pt="Jardinagem" data-en="Gardening">Jardinagem</small></span></a>
+        <p data-pt="Manutenção de jardins, podas, rega automática e tratamento de palmeiras em Lagoa e arredores." data-en="Garden maintenance, pruning, automatic irrigation and palm tree treatment in Lagoa and surrounding areas.">Manutenção de jardins, podas, rega automática e tratamento de palmeiras em Lagoa e arredores.</p>
+      </div>
+      <div>
+        <h4 data-pt="Serviços" data-en="Services">Serviços</h4>
+        <a href="#servicos" data-pt="Manutenção de jardins" data-en="Garden maintenance">Manutenção de jardins</a>
+        <a href="#servicos" data-pt="Podas e topiária" data-en="Pruning &amp; topiary">Podas e topiária</a>
+        <a href="#servicos" data-pt="Rega automática" data-en="Automatic irrigation">Rega automática</a>
+        <a href="#servicos" data-pt="Tratamento de palmeiras" data-en="Palm tree treatment">Tratamento de palmeiras</a>
+      </div>
+      <div>
+        <h4 data-pt="Zona" data-en="Area">Zona</h4>
+        <span>Lagoa, Algarve</span>
+        <span data-pt="e arredores" data-en="and surrounding areas">e arredores</span>
+      </div>
+      <div>
+        <h4 data-pt="Contactos" data-en="Contacts">Contactos</h4>
+        <a href="tel:+351962143383">T — 962 143 383</a>
+        <a href="tel:+351919077929">T — 919 077 929</a>
+        <a href="mailto:f.j.costagardens@gmail.com">E — f.j.costagardens@gmail.com</a>
+        <a href="https://www.instagram.com/f.j.costagardens/" target="_blank" rel="noopener">IG — @f.j.costagardens</a>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>Costa's Garden © <span id="y"></span></span>
+      <span data-pt="Fotos do topo e da rega: Unsplash" data-en="Header and irrigation photos: Unsplash">Fotos do topo e da rega: Unsplash</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351962143383" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('solid', scrollY > 80);
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+function setLang(l){
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-pt]').forEach(el => { el.textContent = el.dataset[l]; });
+  document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.l === l));
+  try { localStorage.setItem('lang', l); } catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
+let saved = null; try { saved = localStorage.getItem('lang'); } catch(e){}
+const initial = saved || ((navigator.language || 'pt').startsWith('pt') ? 'pt' : 'en');
+if (initial !== 'pt') setLang(initial);
+
+const ba = document.getElementById('ba');
+const move = x => { const r = ba.getBoundingClientRect(); ba.style.setProperty('--pos', Math.min(100, Math.max(0, (x - r.left) / r.width * 100)) + '%'); };
+let drag = false;
+ba.addEventListener('pointerdown', e => { drag = true; ba.setPointerCapture(e.pointerId); move(e.clientX); });
+ba.addEventListener('pointermove', e => drag && move(e.clientX));
+ba.addEventListener('pointerup', () => drag = false);
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.1});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
