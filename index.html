@@ -95,7 +95,10 @@ section{padding:120px 0}
 @media(max-width:900px){.ba-grid{grid-template-columns:1fr;gap:40px}}
 .kicker{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
 .ba-copy h3{font-weight:300;font-size:clamp(2rem,4vw,3rem);line-height:1.15;color:var(--ink);margin:14px 0 20px}
-.ba-copy p{max-width:44ch}
+.ba-copy p{max-width:44ch;min-height:5.4em}
+.ba-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.ba-tabs button{font:inherit;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;padding:11px 18px;border:1px solid var(--muted);background:none;color:var(--muted);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.ba-tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
 .ba{position:relative;overflow:hidden;aspect-ratio:3/4;width:100%;max-width:440px;margin:0 auto;user-select:none;touch-action:pan-y;cursor:ew-resize}
 .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ba .after{clip-path:inset(0 0 0 var(--pos,50%))}
@@ -198,7 +201,10 @@ footer{background:var(--black);color:#9a9a9a;font-size:.84rem;padding:80px 0 34p
     <figure><img loading="lazy" src="img/oliveiras.jpg" style="object-position:center 60%" alt="Olival com oliveiras podadas em nuvem"><figcaption data-pt="Oliveiras podadas em nuvem" data-en="Cloud-pruned olive trees">Oliveiras podadas em nuvem</figcaption></figure>
     <figure><img loading="lazy" src="img/lago-topiaria.jpg" style="object-position:center 65%" alt="Topiária e buxos redondos junto a um lago"><figcaption data-pt="Topiária junto ao lago" data-en="Topiary by the pond">Topiária junto ao lago</figcaption></figure>
     <figure><img loading="lazy" src="img/ciprestes-buda.jpg" style="object-position:center 70%" alt="Jardim formal com sebes de buxo e ciprestes"><figcaption data-pt="Sebes de buxo e ciprestes" data-en="Box hedges and cypresses">Sebes de buxo e ciprestes</figcaption></figure>
-    <figure><img loading="lazy" src="img/palmeiras-washingtonia.jpg" style="object-position:center 30%" alt="Palmeiras washingtonia limpas"><figcaption data-pt="Limpeza de palmeiras" data-en="Palm cleaning">Limpeza de palmeiras</figcaption></figure>  </div>
+    <figure><img loading="lazy" src="img/palmeiras-depois.jpg" style="object-position:center 18%" alt="Avenida de palmeiras washingtonia limpas"><figcaption data-pt="Limpeza de palmeiras" data-en="Palm cleaning">Limpeza de palmeiras</figcaption></figure>
+    <figure><img loading="lazy" src="img/limpeza-terreno.jpg" style="object-position:center 55%" alt="Caminho e canteiros limpos junto a uma moradia"><figcaption data-pt="Limpeza de canteiros e caminhos" data-en="Bed and path clearing">Limpeza de canteiros e caminhos</figcaption></figure>
+    <figure><img loading="lazy" src="img/rega-gota-a-gota.jpg" style="object-position:center 30%" alt="Anel de rega gota a gota instalado à volta de uma árvore"><figcaption data-pt="Rega gota a gota" data-en="Drip irrigation">Rega gota a gota</figcaption></figure>
+  </div>
 </section>
 
 <section class="ba-sec" style="margin-top:120px">
@@ -206,11 +212,16 @@ footer{background:var(--black);color:#9a9a9a;font-size:.84rem;padding:80px 0 34p
     <div class="ba-copy reveal">
       <span class="kicker" data-pt="Antes e depois" data-en="Before &amp; after">Antes e depois</span>
       <h3 data-pt="A diferença vê-se." data-en="You can see the difference.">A diferença vê-se.</h3>
-      <p data-pt="Poda e modelação de copa num trabalho nosso: a árvore volta a ter forma e o jardim fica arrumado. Arraste para comparar." data-en="Crown pruning and shaping on one of our jobs: the tree gets its shape back and the garden looks tidy. Drag to compare.">Poda e modelação de copa num trabalho nosso: a árvore volta a ter forma e o jardim fica arrumado. Arraste para comparar.</p>
+      <p id="ba-txt" data-pt="Poda e modelação de copa num trabalho nosso: a árvore volta a ter forma e o jardim fica arrumado. Arraste para comparar." data-en="Crown pruning and shaping on one of our jobs: the tree gets its shape back and the garden looks tidy. Drag to compare.">Poda e modelação de copa num trabalho nosso: a árvore volta a ter forma e o jardim fica arrumado. Arraste para comparar.</p>
+      <div class="ba-tabs" role="tablist">
+        <button class="on" type="button" data-job="poda" data-pt="Poda" data-en="Pruning">Poda</button>
+        <button type="button" data-job="palmeiras" data-pt="Palmeiras" data-en="Palm trees">Palmeiras</button>
+        <button type="button" data-job="oleandros" data-pt="Oleandros" data-en="Oleanders">Oleandros</button>
+      </div>
     </div>
     <div class="ba reveal" id="ba">
-      <img src="img/poda-antes.jpg" alt="Árvore antes da poda">
-      <img class="after" src="img/poda-depois.jpg" alt="Árvore depois da poda">
+      <img id="ba-before" src="img/poda-antes.jpg" alt="Árvore antes da poda">
+      <img id="ba-after" class="after" src="img/poda-depois.jpg" alt="Árvore depois da poda">
       <span class="tag l" data-pt="Antes" data-en="Before">Antes</span>
       <span class="tag r" data-pt="Depois" data-en="After">Depois</span>
       <div class="bar"></div>
@@ -247,7 +258,7 @@ footer{background:var(--black);color:#9a9a9a;font-size:.84rem;padding:80px 0 34p
         </ul>
       </article>
       <article class="svc reveal">
-        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1770664945615-52203ab54c88?w=900&q=75&auto=format&fit=crop" alt="Aspersores a regar relva"></div>
+        <div class="ph"><img loading="lazy" src="img/rega-gota-a-gota.jpg" style="object-position:center 30%" alt="Rega gota a gota instalada pela Costa's Garden"></div>
         <h3 data-pt="Rega automática" data-en="Automatic irrigation">Rega automática</h3>
         <p data-pt="Rega bem feita poupa água, e no Algarve isso conta. Instalamos e reparamos." data-en="Good irrigation saves water, which matters in the Algarve. We install and repair.">Rega bem feita poupa água, e no Algarve isso conta. Instalamos e reparamos.</p>
         <ul>
@@ -257,7 +268,7 @@ footer{background:var(--black);color:#9a9a9a;font-size:.84rem;padding:80px 0 34p
         </ul>
       </article>
       <article class="svc reveal">
-        <div class="ph"><img loading="lazy" src="img/palmeiras-washingtonia.jpg" style="object-position:center 25%" alt="Palmeiras tratadas pela Costa's Garden"></div>
+        <div class="ph"><img loading="lazy" src="img/palmeiras-depois.jpg" style="object-position:center 30%" alt="Palmeiras tratadas pela Costa's Garden"></div>
         <h3 data-pt="Tratamento de palmeiras" data-en="Palm tree treatment">Tratamento de palmeiras</h3>
         <p data-pt="O escaravelho-vermelho (Rhynchophorus ferrugineus) é a maior ameaça às palmeiras do Algarve. Protegemos as suas antes que seja tarde." data-en="The red palm weevil (Rhynchophorus ferrugineus) is the biggest threat to palm trees in the Algarve. We protect yours before it's too late.">O escaravelho-vermelho (Rhynchophorus ferrugineus) é a maior ameaça às palmeiras do Algarve. Protegemos as suas antes que seja tarde.</p>
         <ul>
@@ -320,7 +331,7 @@ footer{background:var(--black);color:#9a9a9a;font-size:.84rem;padding:80px 0 34p
     </div>
     <div class="fbottom">
       <span>Costa's Garden © <span id="y"></span></span>
-      <span data-pt="Fotos do topo e da rega: Unsplash" data-en="Header and irrigation photos: Unsplash">Fotos do topo e da rega: Unsplash</span>
+      <span data-pt="Foto do topo: Unsplash" data-en="Header photo: Unsplash">Foto do topo: Unsplash</span>
     </div>
   </div>
 </footer>
@@ -352,6 +363,28 @@ let drag = false;
 ba.addEventListener('pointerdown', e => { drag = true; ba.setPointerCapture(e.pointerId); move(e.clientX); });
 ba.addEventListener('pointermove', e => drag && move(e.clientX));
 ba.addEventListener('pointerup', () => drag = false);
+
+const jobs = {
+  poda: {b:'img/poda-antes.jpg', a:'img/poda-depois.jpg', ba:'Árvore antes da poda', aa:'Árvore depois da poda',
+    pt:'Poda e modelação de copa num trabalho nosso: a árvore volta a ter forma e o jardim fica arrumado. Arraste para comparar.',
+    en:'Crown pruning and shaping on one of our jobs: the tree gets its shape back and the garden looks tidy. Drag to compare.'},
+  palmeiras: {b:'img/palmeiras-antes.jpg', a:'img/palmeiras-depois.jpg', ba:'Palmeiras com folhas secas e cachos antes da limpeza', aa:'Palmeiras limpas depois do trabalho',
+    pt:'Limpeza de palmeiras washingtonia: tiramos as folhas secas e os cachos, e a palmeira fica limpa e segura. Arraste para comparar.',
+    en:'Washingtonia palm cleaning: we remove dry fronds and fruit clusters, leaving the palm clean and safe. Drag to compare.'},
+  oleandros: {b:'img/oleandros-antes.jpg', a:'img/oleandros-depois.jpg', ba:'Oleandro grande e descontrolado junto ao portão', aa:'Oleandro rebaixado depois da poda',
+    pt:'Rebaixamento de oleandros: um arbusto que tapava o portão é cortado baixo para rebentar mais denso e saudável. Arraste para comparar.',
+    en:'Oleander cut-back: a shrub that was blocking the gate is cut low so it grows back denser and healthier. Drag to compare.'}
+};
+const baTxt = document.getElementById('ba-txt'), bImg = document.getElementById('ba-before'), aImg = document.getElementById('ba-after');
+Object.values(jobs).forEach(j => { new Image().src = j.b; new Image().src = j.a; });
+document.querySelectorAll('.ba-tabs button').forEach(btn => btn.addEventListener('click', () => {
+  const j = jobs[btn.dataset.job];
+  bImg.src = j.b; bImg.alt = j.ba; aImg.src = j.a; aImg.alt = j.aa;
+  baTxt.dataset.pt = j.pt; baTxt.dataset.en = j.en;
+  baTxt.textContent = j[document.documentElement.lang === 'en' ? 'en' : 'pt'];
+  ba.style.setProperty('--pos', '50%');
+  document.querySelectorAll('.ba-tabs button').forEach(b => b.classList.toggle('on', b === btn));
+}));
 
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.1});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
