@@ -3,16 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Costa's Garden · Jardinagem em Lagoa, Algarve</title>
+<title>Jardinagem em Lagoa e Portimão, Algarve · Costa's Garden</title>
 <meta name="description" content="Costa's Garden — manutenção de jardins, podas, rega automática e tratamento de palmeiras (escaravelho-vermelho) em Lagoa, Portimão, Alvor, Carvoeiro, Ferragudo e Porches (Algarve). Orçamento grátis por WhatsApp.">
+<link rel="canonical" href="https://costagardens.com/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2f7d1e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Costa's Garden">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://costagardens.com/">
+<meta property="og:title" content="Costa's Garden · Jardinagem em Lagoa, Algarve">
+<meta property="og:description" content="Manutenção de jardins, podas, rega automática e tratamento de palmeiras em Lagoa, Portimão, Alvor, Carvoeiro, Ferragudo e Porches. Orçamento grátis.">
+<meta property="og:image" content="https://costagardens.com/img/jardim-palmeira.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&family=Fraunces:opsz,wght@9..144,700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LandscapingBusiness","name":"Costa's Garden",
-"telephone":["+351962143383","+351919077929"],"email":"f.j.costagardens@gmail.com",
-"address":{"@type":"PostalAddress","addressLocality":"Lagoa","addressRegion":"Algarve","addressCountry":"PT"},
-"areaServed":["Lagoa","Portimão","Alvor","Carvoeiro","Ferragudo","Porches"],"sameAs":["https://www.instagram.com/f.j.costagardens/"]}
+{"@context":"https://schema.org","@type":"LandscapingBusiness","@id":"https://costagardens.com/#empresa",
+"name":"Costa's Garden","url":"https://costagardens.com/","image":"https://costagardens.com/img/jardim-palmeira.jpg",
+"description":"Jardinagem em Lagoa, Algarve: manutenção de jardins, podas e topiária, rega automática e tratamento de palmeiras.",
+"telephone":"+351962143383","email":"f.j.costagardens@gmail.com",
+"contactPoint":[{"@type":"ContactPoint","telephone":"+351962143383","contactType":"customer service","availableLanguage":["Portuguese","English"]},{"@type":"ContactPoint","telephone":"+351919077929","contactType":"customer service","availableLanguage":["Portuguese","English"]}],
+"address":{"@type":"PostalAddress","addressLocality":"Lagoa","addressRegion":"Faro","addressCountry":"PT"},
+"areaServed":[{"@type":"City","name":"Lagoa"},{"@type":"City","name":"Portimão"},{"@type":"City","name":"Alvor"},{"@type":"City","name":"Carvoeiro"},{"@type":"City","name":"Ferragudo"},{"@type":"City","name":"Porches"}],
+"knowsLanguage":["pt","en"],
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços de jardinagem","itemListElement":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Manutenção de jardins"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Podas e topiária"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Rega automática"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tratamento de palmeiras (escaravelho-vermelho)"}}]},
+"sameAs":["https://www.instagram.com/f.j.costagardens/"]}
 </script>
 <style>
 :root{
@@ -348,6 +370,7 @@ addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimat
 
 function setLang(l){
   document.documentElement.lang = l;
+  document.title = l === 'en' ? "Gardener in Lagoa & Portimão, Algarve · Costa's Garden" : "Jardinagem em Lagoa e Portimão, Algarve · Costa's Garden";
   document.querySelectorAll('[data-pt]').forEach(el => { el.textContent = el.dataset[l]; });
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.l === l));
   try { localStorage.setItem('lang', l); } catch(e){}
